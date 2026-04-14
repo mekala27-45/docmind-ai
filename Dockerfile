@@ -11,8 +11,9 @@ RUN apt-get update && \
 
 WORKDIR /app
 
-# Copy dependency metadata first (better layer caching)
+# Copy dependency metadata + version file first (better layer caching)
 COPY pyproject.toml README.md ./
+COPY src/docmind_ai/__init__.py ./src/docmind_ai/__init__.py
 
 # Install the package with the streamlit extra
 RUN pip install ".[streamlit]" --no-cache-dir
