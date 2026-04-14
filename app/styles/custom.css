@@ -1,0 +1,103 @@
+/* DocMind AI — Custom Dark Theme */
+
+/* Main background gradient */
+.stApp {
+    background: linear-gradient(135deg, #0F172A 0%, #1a1a2e 50%, #0F172A 100%);
+}
+
+/* Hero text with animated gradient */
+.hero-title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #6366F1, #8B5CF6, #EC4899, #6366F1);
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradient-shift 4s ease infinite;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.hero-subtitle {
+    text-align: center;
+    color: #94A3B8;
+    font-size: 1.15rem;
+    margin-top: 4px;
+}
+
+@keyframes gradient-shift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Card styling */
+.doc-card {
+    background: #1E293B;
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 8px 0;
+}
+
+/* Citation card */
+.citation-card {
+    background: rgba(99, 102, 241, 0.08);
+    border-left: 3px solid #6366F1;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin: 6px 0;
+    font-size: 0.9rem;
+}
+
+/* Confidence badge */
+.confidence-high { color: #10B981; font-weight: 600; }
+.confidence-medium { color: #F59E0B; font-weight: 600; }
+.confidence-low { color: #EF4444; font-weight: 600; }
+
+/* Chunk explorer */
+.chunk-card {
+    background: #1E293B;
+    border: 1px solid rgba(99, 102, 241, 0.15);
+    border-radius: 8px;
+    padding: 12px;
+    margin: 6px 0;
+    font-size: 0.85rem;
+}
+
+/* Tab styling */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background: transparent;
+    border-radius: 8px;
+    padding: 8px 16px;
+}
+
+/* Chat messages */
+.stChatMessage {
+    background: #1E293B !important;
+    border-radius: 12px;
+}
+
+/* Metrics */
+.metric-card {
+    background: #1E293B;
+    border: 1px solid rgba(99, 102, 241, 0.15);
+    border-radius: 10px;
+    padding: 16px;
+    text-align: center;
+}
+
+.metric-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #6366F1;
+}
+
+.metric-label {
+    font-size: 0.85rem;
+    color: #94A3B8;
+}

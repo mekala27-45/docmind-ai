@@ -1,0 +1,29 @@
+name: HuggingFace Spaces Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    name: Deploy to HuggingFace Space
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          lfs: true
+
+      - name: Install Git LFS
+        run: git lfs install
+
+      - name: Copy HuggingFace README
+        run: cp README_HF.md README.md
+
+      - name: Push to HuggingFace Space
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          git remote add hf https://mekalaajayk:$HF_TOKEN@huggingface.co/spaces/mekalaajayk/docmind-ai
+          git push hf main --force
