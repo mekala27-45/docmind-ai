@@ -18,8 +18,13 @@ jobs:
       - name: Install Git LFS
         run: git lfs install
 
-      - name: Copy HuggingFace README
-        run: cp README_HF.md README.md
+      - name: Prepare for HuggingFace
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          cp README_HF.md README.md
+          git add README.md
+          git commit -m "chore: swap README for HF deployment"
 
       - name: Push to HuggingFace Space
         env:
