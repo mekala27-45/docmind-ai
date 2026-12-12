@@ -6,10 +6,12 @@ DocMind AI provides a command-line interface through the `docmind` command, buil
 
 ## Installation
 
-The CLI is installed automatically with the package:
+The CLI is installed with the package. Install from a clone of the repo:
 
 ```bash
-pip install docmind-ai
+git clone https://github.com/mekala27-45/docmind-ai.git
+cd docmind-ai
+pip install -e .
 docmind --version
 ```
 
