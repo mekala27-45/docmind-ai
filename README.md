@@ -5,9 +5,8 @@
 **Intelligent Document Q&A powered by RAG**
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
-[![PyPI version](https://img.shields.io/pypi/v/docmind-ai.svg)](https://pypi.org/project/docmind-ai/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/mekala27-45/docmind-ai/blob/main/LICENSE)
-[![Tests](https://img.shields.io/badge/tests-passing-brightgreen.svg)]()
+[![CI](https://github.com/mekala27-45/docmind-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/mekala27-45/docmind-ai/actions/workflows/ci.yml)
 [![Docs](https://img.shields.io/badge/docs-mkdocs-blue.svg)](https://mekala27-45.github.io/docmind-ai/)
 [![HuggingFace Space](https://img.shields.io/badge/%F0%9F%A4%97-HuggingFace%20Space-yellow.svg)](https://huggingface.co/spaces/mekalaajayk/docmind-ai)
 [![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://docs.astral.sh/ruff/)
@@ -15,8 +14,7 @@
 Upload documents. Ask questions. Get answers with citations.
 
 [Live Demo](https://huggingface.co/spaces/mekalaajayk/docmind-ai) |
-[Documentation](https://mekala27-45.github.io/docmind-ai/) |
-[PyPI](https://pypi.org/project/docmind-ai/)
+[Documentation](https://mekala27-45.github.io/docmind-ai/)
 
 </div>
 
@@ -90,14 +88,18 @@ flowchart LR
 
 ### Install
 
+DocMind AI is not published on PyPI yet, so install it from source:
+
 ```bash
-pip install docmind-ai
+git clone https://github.com/mekala27-45/docmind-ai.git
+cd docmind-ai
+pip install -e .
 ```
 
 With all extras (Streamlit UI + Gemini provider):
 
 ```bash
-pip install "docmind-ai[all]"
+pip install -e ".[all]"
 ```
 
 ### Python API
