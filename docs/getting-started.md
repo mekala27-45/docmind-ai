@@ -6,19 +6,9 @@ This guide walks you through installing DocMind AI and running your first docume
 
 ## Installation
 
-### From PyPI
-
-```bash
-pip install docmind-ai
-```
-
-To include the Streamlit UI and Gemini provider:
-
-```bash
-pip install "docmind-ai[all]"
-```
-
 ### From Source
+
+DocMind AI is not published on PyPI yet, so install it from a clone.
 
 ```bash
 git clone https://github.com/mekala27-45/docmind-ai.git
@@ -99,8 +89,8 @@ docmind demo
 ### Streamlit UI
 
 ```bash
-# Install with the streamlit extra
-pip install "docmind-ai[streamlit]"
+# Install with the streamlit extra, from the repo root
+pip install -e ".[streamlit]"
 
 # Run the app
 streamlit run app/streamlit_app.py
